@@ -1,0 +1,118 @@
+╔══════════════════════════════════════════════════════════════════╗
+║   DEPLOY GUIDE  —  India Crash Screener on Streamlit Cloud      ║
+║   Free · Public URL · Password Protected                        ║
+╚══════════════════════════════════════════════════════════════════╝
+
+Your live URL will look like:
+  https://your-app-name.streamlit.app
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 1 — Create a free GitHub account (if you don't have one)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  → Go to https://github.com/signup
+  → Sign up with your email
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 2 — Create a new GitHub repository
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  → Go to https://github.com/new
+  → Repository name: crash-screener  (or any name you like)
+  → Set to PUBLIC  ✓  (required for free Streamlit Cloud)
+  → Click "Create repository"
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 3 — Upload your files to GitHub
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Upload ONLY these files (NOT secrets.toml):
+
+    app.py
+    requirements.txt
+    .streamlit/config.toml
+    .gitignore
+
+  How to upload:
+  → On your new repo page, click "uploading an existing file"
+  → Drag and drop the files above
+  → Click "Commit changes"
+
+  ⚠️  DO NOT upload .streamlit/secrets.toml  — this has your password
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 4 — Create a free Streamlit Cloud account
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  → Go to https://share.streamlit.io
+  → Click "Sign up" and use your GitHub account to log in
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 5 — Deploy the app
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  → Click "New app"
+  → Repository:   your-github-username/crash-screener
+  → Branch:       main
+  → Main file:    app.py
+  → Click "Deploy!"
+
+  Streamlit will build and deploy in ~2 minutes.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 6 — Add your password (IMPORTANT)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Once deployed, set your password securely:
+
+  → In Streamlit Cloud dashboard, click your app
+  → Click the 3-dot menu  ⋮  → "Settings"
+  → Click "Secrets" tab
+  → Paste exactly this (change the password to whatever you want):
+
+      APP_PASSWORD = "YourChosenPassword123"
+
+  → Click "Save"
+  → App will restart automatically
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+STEP 7 — Share with clients
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Your app URL will be:
+    https://your-github-username-crash-screener-app-xxxx.streamlit.app
+
+  Share this URL + password with your clients.
+  Anyone with the password can access it from any browser, anywhere.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CHANGING THE PASSWORD LATER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  → Go to Streamlit Cloud dashboard
+  → App Settings → Secrets
+  → Change APP_PASSWORD value
+  → Save → app restarts in 10 seconds
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+LIMITS OF FREE TIER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ✓  Unlimited users
+  ✓  Always-on (no sleeping)
+  ✓  1 GB RAM
+  ✓  Free forever
+  ✗  App must be in a public GitHub repo
+  ✗  Streamlit branding in corner (small)
+
+  If you want a private repo + custom domain later:
+  → Upgrade to Streamlit Teams ($0–$250/mo) OR
+  → Move to Railway.app ($5/mo) — I can help with that too
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+DEFAULT PASSWORD (change immediately after deploy)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  crashscreener2026
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Built for educational/research purposes only. Not investment advice.
